@@ -1,0 +1,19 @@
+# Git & GitHub
+.git
+.github
+.gitignore
+
+# Build artifacts
+target/
+**/*.rs.bk
+
+# Docs & IDE
+README.md
+LICENSE
+.idea/
+.vscode/
+.DS_Store
+
+# Local environment files
+.env
+.env.*
